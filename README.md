@@ -2,6 +2,9 @@
 
 Frontend for the Rezolved support ticket system.
 
+# Live Demo
+https://rezolved.onrender.com
+
 ## Admin Page Guide
 
 This guide explains how the admin-facing pages work, based on the screenshots in client/src/assets.
