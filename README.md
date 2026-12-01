@@ -112,3 +112,8 @@ Create client/.env with:
 ```bash
 VITE_APP_APIURL=http://localhost:3001
 ```
+
+## What I built (Praise Ayoola)
+I was one of a team of six. My work:
+- **Ticket interface (client):** wrote `src/datasource/api-tickets.js`, the authenticated API client for listing, creating, reading, updating, changing status, cancelling, restoring and deleting tickets. I also built out the ticket list, list item actions (edit, cancel, restore, delete, plus a locked state), the ticket form, and the add and edit pages, and updated the router and auth helper to match.
+- **Ticket and event API (first backend version):** wrote the original Mongoose models, controllers and routes for tickets and events. The team later reworked these into the current `backend/`.
